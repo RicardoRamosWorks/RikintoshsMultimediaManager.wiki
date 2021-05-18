@@ -39,8 +39,8 @@ And it should be excluded:
 
 All texts must be strings for a txt
 
-PROBLEMAS A SEREM RESOLVIDOS:
+PROBLEMS TO BE SOLVED:
 
-- Como detectar e instalar drivers (automaticamente)? Tem que ser de forma silenciosa, numa tela de loading, mas nada de windows.
+- How to detect and install drivers (automatically)? It has to be silently, on a loading screen, but no windows.
 
-- Como instalar drivers manualmente? (um zip com os drivers seria util, mas como falar para o sistema a forma de instala-los)
+- How to install drivers manually? (a zip with the drivers would be useful, but how to tell the system how to install them)
