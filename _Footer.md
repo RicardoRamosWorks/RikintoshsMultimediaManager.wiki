@@ -1,0 +1,1 @@
+Follow the development daily at: [https://rikintoshsmultimediamanager.blogspot.com/](https://rikintoshsmultimediamanager.blogspot.com/)
