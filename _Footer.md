@@ -1,1 +1,1 @@
-Follow the development daily at: [https://rikintoshsmultimediamanager.blogspot.com/](https://rikintoshsmultimediamanager.blogspot.com/)
+Details about the project, and a diary, are only available on the blog: [https://rikintoshsmultimediamanager.blogspot.com/](https://rikintoshsmultimediamanager.blogspot.com/)
